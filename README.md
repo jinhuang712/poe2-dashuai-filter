@@ -8,10 +8,10 @@
 
 | 从哪里下载 | 安装程序 | 压缩包 |
 |---|---|---|
-| 介绍网页 | [下载](https://huangjin.online/poe2/dashuai-filter/installer.exe) | [下载](https://huangjin.online/poe2/dashuai-filter/filters.zip) |
+| 国内 | [下载](https://poe2-cn-dashuai.tos-cn-beijing.volces.com/dashuai-filter/%E5%AE%89%E8%A3%85%E5%A4%A7%E5%B8%85%E8%BF%87%E6%BB%A4%E5%99%A8.exe) | [下载](https://poe2-cn-dashuai.tos-cn-beijing.volces.com/dashuai-filter/%E5%A4%A7%E5%B8%85%E8%BF%87%E6%BB%A4%E5%99%A8.zip) |
 | GitHub | [下载](https://github.com/jinhuang712/poe2-dashuai-filter/releases/latest/download/dashuai-filter-installer.exe) | [下载](https://github.com/jinhuang712/poe2-dashuai-filter/releases/latest/download/dashuai-filter.zip) |
 
-国内下载慢，可以用 [夸克网盘](https://pan.quark.cn/s/fa036c882ffc)，需要登录。
+下载不了，可以用 [夸克网盘](https://pan.quark.cn/s/fa036c882ffc)，需要登录。
 
 效果预览和安装说明见 https://huangjin.online/poe2/dashuai-filter/
 
